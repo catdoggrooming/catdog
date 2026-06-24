@@ -13,28 +13,7 @@
 <script>try{if(!sessionStorage.getItem("catdogIntro")){document.documentElement.className+=" intro-on";sessionStorage.setItem("catdogIntro","1");}}catch(e){}</script>
 </head>
 <body>
-<div class="intro" id="intro" aria-hidden="true">
- <div class="tongue-wipe"></div>
- <div class="smear"></div>
- <svg class="dog-face" viewBox="0 0 200 210" xmlns="http://www.w3.org/2000/svg">
- <ellipse cx="46" cy="118" rx="30" ry="54" fill="#C57B2E"/>
- <ellipse cx="154" cy="118" rx="30" ry="54" fill="#C57B2E"/>
- <ellipse cx="46" cy="118" rx="17" ry="36" fill="#AF6921"/>
- <ellipse cx="154" cy="118" rx="17" ry="36" fill="#AF6921"/>
- <ellipse cx="100" cy="98" rx="72" ry="68" fill="#EBA948"/>
- <ellipse cx="100" cy="122" rx="48" ry="50" fill="#F6CC82"/>
- <ellipse cx="73" cy="90" rx="11" ry="13" fill="#39281a"/>
- <ellipse cx="127" cy="90" rx="11" ry="13" fill="#39281a"/>
- <circle cx="77" cy="85" r="3.6" fill="#fff"/>
- <circle cx="131" cy="85" r="3.6" fill="#fff"/>
- <ellipse cx="100" cy="120" rx="16" ry="12" fill="#2a1d12"/>
- <ellipse cx="94" cy="116" rx="4.5" ry="3" fill="#5e4a39"/>
- <g class="tongue">
- <path d="M84 130 Q100 136 116 130 L113 168 Q100 182 87 168 Z" fill="#FF6F86"/>
- <line x1="100" y1="136" x2="100" y2="168" stroke="#E2536C" stroke-width="3"/>
- </g>
- </svg>
-</div>
+<div class="intro" id="intro" aria-hidden="true"><img class="dog-real" src="images/intro-dog.png" alt=""><div class="smear"></div></div>
 
 
 <!-- HEADER -->
@@ -107,6 +86,7 @@
 
 <!-- SERVICES -->
 <section class="sec bg-sand" id="services">
+  <span class="sticker amber" style="top:34px;left:4%;transform:rotate(-10deg)">🐶</span><span class="sticker teal sm" style="bottom:40px;right:5%;transform:rotate(12deg)">🐾</span>
  <div class="container">
  <div class="sec-head reveal">
  <span class="kicker">🛁 <span data-en>What we do</span><span data-pt>O que fazemos</span></span>
@@ -144,6 +124,7 @@
 
 <!-- WHY US -->
 <section class="sec">
+  <span class="sticker coral" style="top:40px;right:5%;transform:rotate(9deg)">🐱</span>
  <div class="container">
  <div class="sec-head reveal">
  <span class="kicker coral">❤️ <span data-en>Why CatDog</span><span data-pt>Por que a CatDog</span></span>
@@ -163,6 +144,7 @@
 
 <!-- ABOUT STRIP -->
 <section class="sec bg-sand">
+  <span class="sticker sm" style="top:60px;right:6%;transform:rotate(-8deg)">🦴</span>
  <div class="container about-grid">
  <div class="about-photo reveal">
  <img src="images/our-staff-catdog-grooming-lowell.jpg" alt="CatDog team in Lowell">
@@ -183,16 +165,17 @@
 <section class="sec" style="padding-top:40px">
  <div class="container">
  <div class="stats reveal">
- <div><div class="num">5.0★</div><div class="lbl"><span data-en>Google rating</span><span data-pt>Avaliação no Google</span></div></div>
- <div><div class="num">5+</div><div class="lbl"><span data-en>Years of care</span><span data-pt>Anos de cuidado</span></div></div>
- <div><div class="num">8</div><div class="lbl"><span data-en>Grooming services</span><span data-pt>Serviços de tosa</span></div></div>
- <div><div class="num">100%</div><div class="lbl"><span data-en>Tail wags guaranteed</span><span data-pt>Rabinhos abanando</span></div></div>
+ <div><div class="num" data-count="5" data-dec="1" data-suffix="★">0</div><div class="lbl"><span data-en>Google rating</span><span data-pt>Avaliação no Google</span></div></div>
+ <div><div class="num" data-count="5" data-suffix="+">0</div><div class="lbl"><span data-en>Years of care</span><span data-pt>Anos de cuidado</span></div></div>
+ <div><div class="num" data-count="8">0</div><div class="lbl"><span data-en>Grooming services</span><span data-pt>Serviços de tosa</span></div></div>
+ <div><div class="num" data-count="100" data-suffix="%">0</div><div class="lbl"><span data-en>Tail wags guaranteed</span><span data-pt>Rabinhos abanando</span></div></div>
  </div>
  </div>
 </section>
 
 <!-- TESTIMONIALS -->
 <section class="sec bg-teal">
+  <span class="sticker amber" style="top:44px;left:4%;transform:rotate(-12deg)">🐾</span>
  <div class="container">
  <div class="sec-head reveal">
  <span class="kicker teal">⭐ <span data-en>Happy clients</span><span data-pt>Clientes felizes</span></span>
@@ -208,6 +191,7 @@
 
 <!-- CTA BAND -->
 <section class="sec">
+  <span class="sticker teal sm" style="top:30px;left:6%;transform:rotate(-9deg)">🐕</span>
  <div class="container">
  <div class="cta-band reveal">
  <h2><span data-en>Ready to pamper your best friend?</span><span data-pt>Pronto para mimar seu melhor amigo?</span></h2>

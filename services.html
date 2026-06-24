@@ -13,28 +13,7 @@
 <script>try{if(!sessionStorage.getItem("catdogIntro")){document.documentElement.className+=" intro-on";sessionStorage.setItem("catdogIntro","1");}}catch(e){}</script>
 </head>
 <body>
-<div class="intro" id="intro" aria-hidden="true">
- <div class="tongue-wipe"></div>
- <div class="smear"></div>
- <svg class="dog-face" viewBox="0 0 200 210" xmlns="http://www.w3.org/2000/svg">
- <ellipse cx="46" cy="118" rx="30" ry="54" fill="#C57B2E"/>
- <ellipse cx="154" cy="118" rx="30" ry="54" fill="#C57B2E"/>
- <ellipse cx="46" cy="118" rx="17" ry="36" fill="#AF6921"/>
- <ellipse cx="154" cy="118" rx="17" ry="36" fill="#AF6921"/>
- <ellipse cx="100" cy="98" rx="72" ry="68" fill="#EBA948"/>
- <ellipse cx="100" cy="122" rx="48" ry="50" fill="#F6CC82"/>
- <ellipse cx="73" cy="90" rx="11" ry="13" fill="#39281a"/>
- <ellipse cx="127" cy="90" rx="11" ry="13" fill="#39281a"/>
- <circle cx="77" cy="85" r="3.6" fill="#fff"/>
- <circle cx="131" cy="85" r="3.6" fill="#fff"/>
- <ellipse cx="100" cy="120" rx="16" ry="12" fill="#2a1d12"/>
- <ellipse cx="94" cy="116" rx="4.5" ry="3" fill="#5e4a39"/>
- <g class="tongue">
- <path d="M84 130 Q100 136 116 130 L113 168 Q100 182 87 168 Z" fill="#FF6F86"/>
- <line x1="100" y1="136" x2="100" y2="168" stroke="#E2536C" stroke-width="3"/>
- </g>
- </svg>
-</div>
+<div class="intro" id="intro" aria-hidden="true"><img class="dog-real" src="images/intro-dog.png" alt=""><div class="smear"></div></div>
 <!-- HEADER -->
 <header class="header" id="header">
  <div class="container nav">
@@ -72,6 +51,7 @@
 
 
 <section class="page-hero">
+  <span class="sticker amber sm" style="top:26px;right:6%;transform:rotate(10deg)">🐾</span>
  <div class="container">
  <div class="crumbs reveal"><a href="index.html"><span data-en>Home</span><span data-pt>Início</span></a> / <span data-en>Services</span><span data-pt>Serviços</span></div>
  <h1 class="reveal"><span data-en>Grooming services in Lowell</span><span data-pt>Serviços de banho e tosa em Lowell</span></h1>
