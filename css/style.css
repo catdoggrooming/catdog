@@ -342,3 +342,6 @@ html.intro-on .intro{display:flex;align-items:center;justify-content:center;posi
 .tst .gtag{display:flex;align-items:center;gap:6px;margin-top:14px;color:var(--ink-soft);font-size:.8rem;font-family:var(--font-display)}
 .tst .gtag .glogo{width:15px;height:15px}
 @media(max-width:600px){.greviews{padding:22px;gap:18px}.gscore{font-size:2.5rem}}
+
+.tst .who b a{color:inherit}
+.tst .who b a:hover{color:var(--amber-deep)}
