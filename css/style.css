@@ -330,7 +330,5 @@ html.intro-on .intro{display:flex;align-items:center;justify-content:center;posi
 .dog-face{width:min(72vw,440px);transform-origin:center;animation:dogIn .95s var(--ease) both}
 @media(min-width:900px){.dog-face{width:min(50vw,580px)}}
 @keyframes dogIn{0%{transform:scale(.2);opacity:0}55%{transform:scale(1.2);opacity:1}75%{transform:scale(1.05)}100%{transform:scale(1.13)}}
-.dog-face .wink{transform-box:fill-box;transform-origin:center;animation:wink 1s var(--ease) .55s both}
-@keyframes wink{0%,30%{transform:scaleY(1)}48%{transform:scaleY(.06)}66%,100%{transform:scaleY(1)}}
 @keyframes introOut{to{opacity:0;transform:scale(1.1);visibility:hidden}}
 @media(prefers-reduced-motion:reduce){html.intro-on .intro{animation:introOut .3s linear .4s forwards}.dog-face,.dog-face .wink{animation:none!important}}
