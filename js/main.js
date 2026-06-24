@@ -57,7 +57,7 @@
   }else{nums.forEach(function(n){n.textContent=parseFloat(n.dataset.count).toFixed(parseInt(n.dataset.dec||'0',10))+(n.dataset.suffix||'');});}
 
   /* ---------- Paw trail (walking pairs, right side, reveal on scroll) ---------- */
-  var PAW='<svg viewBox="0 0 64 64" width="58" height="58"><g fill="currentColor">'
+  var PAW='<svg viewBox="0 0 64 64" width="78" height="78"><g fill="currentColor">'
     +'<ellipse cx="32" cy="43" rx="15" ry="12"/>'
     +'<ellipse cx="14" cy="27" rx="6" ry="8"/>'
     +'<ellipse cx="26" cy="17" rx="6" ry="8.5"/>'
@@ -75,19 +75,19 @@
   }
   function buildTrail(){
     if(trail){trail.remove();trail=null;paws=[];}
-    if(window.innerWidth<1100) return;
+    if(window.innerWidth<768) return;
     var gutter=(window.innerWidth-1200)/2;
-    var colW=Math.max(104,gutter+20);
+    var colW=Math.max(150,gutter+72);
     trail=document.createElement('div');
     trail.className='paw-trail';
     trail.style.width=colW+'px';
     var docH=document.body.scrollHeight;
     trail.style.height=docH+'px';
-    var step=200,start=380,count=Math.floor((docH-start-140)/step);
+    var step=215,start=380,count=Math.floor((docH-start-150)/step);
     for(var i=0;i<count;i++){
       var y=start+i*step;
-      addPaw(colW*0.26, y,      200);
-      addPaw(colW*0.56, y+62,   216);
+      addPaw(colW*0.22, y,      200);
+      addPaw(colW*0.54, y+66,   216);
     }
     document.body.appendChild(trail);
     revealPaws();

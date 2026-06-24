@@ -287,11 +287,11 @@ section{position:relative}
 
 /* ===== Paw trail (scroll reveal, walking path on right) ===== */
 .paw-trail{position:absolute;top:0;right:0;pointer-events:none;z-index:2}
-.paw-print{position:absolute;color:rgba(240,138,29,.15);opacity:0;
+.paw-print{position:absolute;color:rgba(238,120,20,.32);opacity:0;
   transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .paw-print.show{opacity:1}
-.paw-print svg{display:block;filter:drop-shadow(0 2px 4px rgba(240,138,29,.06))}
-@media(max-width:1099px){.paw-trail{display:none}}
+.paw-print svg{display:block;filter:drop-shadow(0 3px 6px rgba(238,120,20,.18))}
+@media(max-width:767px){.paw-trail{display:none}}
 
 /* ===== Intro / realistic lick animation ===== */
 .intro{display:none}
