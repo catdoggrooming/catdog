@@ -102,7 +102,7 @@
     }
   }
   var ticking=false;
-  window.addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(function(){revealPaws();revealPets();ticking=false;});ticking=true;}},{passive:true});
+  window.addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(function(){revealPaws();revealPets();dimPets();ticking=false;});ticking=true;}},{passive:true});
   var rsz;window.addEventListener('resize',function(){clearTimeout(rsz);rsz=setTimeout(function(){buildTrail();buildPets();},250);});
   window.addEventListener('load',function(){buildTrail();buildPets();});
 
@@ -132,7 +132,7 @@
       y += h*0.80; i++;
     }
     document.body.appendChild(ptrail);
-    revealPets();
+    revealPets();dimPets();
   }
   function revealPets(){
     var trig=window.scrollY+window.innerHeight*0.85;
@@ -141,20 +141,25 @@
     }
   }
 
-  /* ---------- Intro realistic lick ---------- */
+
+  function dimPets(){
+    for(var i=0;i<pets.length;i++){var p=pets[i];
+      if(!p.classList.contains('show')){continue;}
+      var r=p.getBoundingClientRect();
+      if(r.bottom<0||r.top>window.innerHeight){continue;}
+      var cy=Math.max(0,Math.min(window.innerHeight-1,r.top+r.height*0.5));
+      var el=document.elementFromPoint(r.left+r.width*0.5, cy);
+      var d=false;
+      if(el){ if(el.tagName==='IMG'){d=true;} else if(el.closest && el.closest('.footer,.stats,.cta-band,.map-wrap,picture,video')){d=true;} }
+      p.classList.toggle('dim',d);
+    }
+  }
+
+  /* ---------- Intro: winking dog ---------- */
   var intro=document.getElementById('intro');
   if(intro && document.documentElement.classList.contains('intro-on')){
-    var pos=[[20,26],[40,20],[58,30],[72,40],[30,46],[64,54],[46,40],[78,60],[24,58],[52,64]];
-    pos.forEach(function(p,i){
-      var d=document.createElement('span');
-      d.className='drop';
-      d.style.left=p[0]+'%';d.style.top=p[1]+'%';
-      d.style.animationDelay=(0.55+i*0.04)+'s, '+(0.9+i*0.03)+'s';
-      d.style.transform='scale('+(0.7+Math.random()*0.7)+')';
-      intro.appendChild(d);
-    });
     function endIntro(){document.documentElement.classList.remove('intro-on');intro.classList.add('hide');}
-    setTimeout(endIntro,2000);
+    setTimeout(endIntro,1950);
     intro.addEventListener('click',endIntro);
   }else if(intro){intro.classList.add('hide');}
 
