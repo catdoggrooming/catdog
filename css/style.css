@@ -330,3 +330,15 @@ html.intro-on .intro{display:flex;align-items:center;justify-content:center;posi
 @keyframes dogIn{0%{transform:scale(.2);opacity:0}55%{transform:scale(1.2);opacity:1}75%{transform:scale(1.05)}100%{transform:scale(1.13)}}
 @keyframes introOut{to{opacity:0;transform:scale(1.1);visibility:hidden}}
 @media(prefers-reduced-motion:reduce){html.intro-on .intro{animation:introOut .3s linear .4s forwards}.dog-face,.dog-face .wink{animation:none!important}}
+
+/* ===== Google reviews ===== */
+.greviews{background:#fff;border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:28px 36px;display:flex;align-items:center;gap:28px;flex-wrap:wrap;justify-content:center;margin-bottom:40px}
+.grating{display:flex;align-items:center;gap:16px}
+.gscore{font-family:var(--font-display);font-weight:600;font-size:3.3rem;color:var(--ink);line-height:1}
+.glabel{display:flex;align-items:center;gap:7px;color:var(--ink-soft);font-size:.95rem;margin-top:5px}
+.glogo{width:20px;height:20px;flex-shrink:0}
+.greviews .stars{font-size:1.25rem}
+.tst .tst-stars{color:var(--amber);font-size:1.05rem;letter-spacing:1px;margin-bottom:8px}
+.tst .gtag{display:flex;align-items:center;gap:6px;margin-top:14px;color:var(--ink-soft);font-size:.8rem;font-family:var(--font-display)}
+.tst .gtag .glogo{width:15px;height:15px}
+@media(max-width:600px){.greviews{padding:22px;gap:18px}.gscore{font-size:2.5rem}}
