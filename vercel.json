@@ -1,4 +1,47 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/home", "destination": "/", "permanent": true },
+    { "source": "/index", "destination": "/", "permanent": true },
+    { "source": "/book", "destination": "/contact", "permanent": true },
+    { "source": "/booking", "destination": "/contact", "permanent": true },
+    { "source": "/book-now", "destination": "/contact", "permanent": true },
+    { "source": "/appointment", "destination": "/contact", "permanent": true },
+    { "source": "/schedule", "destination": "/contact", "permanent": true },
+    { "source": "/location", "destination": "/contact", "permanent": true },
+    { "source": "/directions", "destination": "/contact", "permanent": true },
+    { "source": "/grooming", "destination": "/services", "permanent": true },
+    { "source": "/dog-grooming", "destination": "/services", "permanent": true },
+    { "source": "/cat-grooming", "destination": "/services", "permanent": true },
+    { "source": "/pet-grooming", "destination": "/services", "permanent": true },
+    { "source": "/services/:path*", "destination": "/services", "permanent": true },
+    { "source": "/prices", "destination": "/faq", "permanent": true },
+    { "source": "/pricing", "destination": "/faq", "permanent": true },
+    { "source": "/reviews", "destination": "/#reviews", "permanent": true },
+    { "source": "/testimonials", "destination": "/#reviews", "permanent": true },
+    { "source": "/daycare", "destination": "/services", "permanent": true },
+    { "source": "/team", "destination": "/about", "permanent": true },
+    { "source": "/taiza", "destination": "/about", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "geolocation=(), microphone=(), camera=()" },
+        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [ { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" } ]
+    },
+    {
+      "source": "/(css|js)/(.*)",
+      "headers": [ { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" } ]
+    }
+  ]
 }

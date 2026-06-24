@@ -357,3 +357,11 @@ html{overflow-x:hidden}
   .blob-1{width:200px;height:200px;right:-20px}
   .blob-2{width:160px;height:160px;left:-20px}
 }
+
+/* ===== Mobile: hero float cards off faces (above/below photo) ===== */
+@media(max-width:760px){
+  .hero-visual{margin-top:60px;margin-bottom:64px}
+  .fc-1{top:-48px;left:50%;right:auto;transform:translateX(-50%) scale(.85)}
+  .fc-2{bottom:-50px;left:50%;right:auto;transform:translateX(-50%) scale(.85)}
+}
+@media(max-width:760px){ .float-card{animation:none} }

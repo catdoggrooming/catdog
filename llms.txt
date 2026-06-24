@@ -1,0 +1,22 @@
+# CatDog Grooming Salon
+
+> Family-owned dog and cat grooming salon in Lowell, Massachusetts. Founded by Taiza Silva in 2020. Rated 5.0 on Google. Bilingual service (English / Portuguese).
+
+CatDog Grooming Salon provides professional pet grooming for dogs and cats in Lowell, MA. Services include full grooming, dog grooming, cat grooming, hygiene grooming, bath and ofuro, nail trim, teeth cleaning (no anesthesia), ear cleaning, anal gland expression and dog daycare. Appointments by phone, WhatsApp or online form. Monthly grooming packages are available.
+
+- Owner: Taiza Silva
+- Address: 684 Lakeview Ave, Lowell, MA, United States
+- Phone: +1 (978) 323-9561
+- WhatsApp: +1 (978) 364-1330
+- Email: taiza@catdogsalon.com
+- Google rating: 5.0 stars
+
+## Pages
+- [Home](https://catdogsalon.com/): overview, services, reviews, booking
+- [Services](https://catdogsalon.com/services): full list of grooming services for dogs and cats
+- [About](https://catdogsalon.com/about): story, owner Taiza Silva, values
+- [FAQ](https://catdogsalon.com/faq): common questions, prices guidance, hours, what to expect
+- [Contact](https://catdogsalon.com/contact): address, phone, WhatsApp, booking form, map
+
+## Reviews
+Real 5-star Google reviews from clients including Gustavo Lopes Braga, Elise Marie, Alex Quintal, Cida Junqueira, Maria Munhoz and Maria Silveira.
