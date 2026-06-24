@@ -345,3 +345,15 @@ html.intro-on .intro{display:flex;align-items:center;justify-content:center;posi
 
 .tst .who b a{color:inherit}
 .tst .who b a:hover{color:var(--amber-deep)}
+
+/* ===== Mobile overflow + hero cards fixes ===== */
+html{overflow-x:hidden}
+.paw-trail,.pets-trail{overflow:hidden}
+@media(max-width:760px){
+  .hero-visual{max-width:330px}
+  .float-card{transform:scale(.78);transform-origin:left center}
+  .fc-1{top:-6px;left:-2px;right:auto}
+  .fc-2{bottom:-6px;left:-2px;right:auto}
+  .blob-1{width:200px;height:200px;right:-20px}
+  .blob-2{width:160px;height:160px;left:-20px}
+}
