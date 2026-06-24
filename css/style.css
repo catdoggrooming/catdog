@@ -313,7 +313,7 @@ section{position:relative}
 .pets-trail{position:absolute;top:0;left:0;pointer-events:none;z-index:2}
 .pet-fig{position:absolute;opacity:0;transform:translateX(-26px) translateY(10px) scale(.92);
   transition:opacity .6s var(--ease),transform .6s var(--ease)}
-.pet-fig.show{opacity:1;transform:none}
+.pet-fig.show{opacity:.32;transform:none}
 .pet-fig img{width:100%;display:block;filter:drop-shadow(0 6px 9px rgba(44,34,24,.12))}
 .pet-fig.show.dim{opacity:.14}
 .pet-fig.dim img{filter:none}
