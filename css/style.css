@@ -333,3 +333,10 @@ html.intro-on .intro{display:block;position:fixed;inset:0;z-index:9999;overflow:
 .sticker.sm{width:56px;height:56px;font-size:1.5rem}
 .sticker.lg{width:88px;height:88px;font-size:2.4rem}
 @media(max-width:760px){.sticker{transform:scale(.7)!important;opacity:.85}.sticker.lg{display:none}}
+
+/* stickers anchored to element borders */
+.svc-card{position:relative}
+.svc-card .img-wrap{border-radius:var(--radius) var(--radius) 0 0}
+.svc-card.pop{overflow:visible}
+.form-card{position:relative}
+.img-sticker-wrap{position:relative;display:block}
