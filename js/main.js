@@ -57,12 +57,13 @@
   }else{nums.forEach(function(n){n.textContent=parseFloat(n.dataset.count).toFixed(parseInt(n.dataset.dec||'0',10))+(n.dataset.suffix||'');});}
 
   /* ---------- Paw trail (walking pairs, right side, reveal on scroll) ---------- */
-  var PAW='<svg viewBox="0 0 64 64" width="78" height="78"><g fill="currentColor">'
+  var PAW_TPL='<svg viewBox="0 0 64 64" width="SZ" height="SZ"><g fill="currentColor">'
     +'<ellipse cx="32" cy="43" rx="15" ry="12"/>'
     +'<ellipse cx="14" cy="27" rx="6" ry="8"/>'
     +'<ellipse cx="26" cy="17" rx="6" ry="8.5"/>'
     +'<ellipse cx="40" cy="17" rx="6" ry="8.5"/>'
     +'<ellipse cx="51" cy="27" rx="6" ry="8"/></g></svg>';
+  var pawHTML=PAW_TPL.replace(/SZ/g,'78');
   var trail=null,paws=[];
   function addPaw(x,y,rot){
     var p=document.createElement('div');
@@ -70,24 +71,27 @@
     p.style.left=x+'px';p.style.top=y+'px';
     p.dataset.y=y;p.dataset.rot=rot;
     p.style.transform='translateY(24px) scale(.5) rotate('+rot+'deg)';
-    p.innerHTML=PAW;
+    p.innerHTML=pawHTML;
     trail.appendChild(p);paws.push(p);
   }
   function buildTrail(){
     if(trail){trail.remove();trail=null;paws=[];}
-    if(window.innerWidth<768) return;
+    if(window.innerWidth<360) return;
+    var mob=window.innerWidth<768;
+    var size=mob?34:78;
+    pawHTML=PAW_TPL.replace(/SZ/g,String(size));
     var gutter=(window.innerWidth-1200)/2;
-    var colW=Math.max(150,gutter+72);
+    var colW=mob?(size+14):Math.max(150,gutter+72);
     trail=document.createElement('div');
     trail.className='paw-trail';
     trail.style.width=colW+'px';
     var docH=document.body.scrollHeight;
     trail.style.height=docH+'px';
-    var step=215,start=380,count=Math.floor((docH-start-150)/step);
+    var step=mob?150:215,start=mob?300:380,count=Math.floor((docH-start-150)/step);
     for(var i=0;i<count;i++){
       var y=start+i*step;
-      addPaw(colW*0.22, y,      200);
-      addPaw(colW*0.54, y+66,   216);
+      if(mob){addPaw(colW*0.02,y,200);addPaw(colW*0.32,y+44,216);}
+      else{addPaw(colW*0.22,y,200);addPaw(colW*0.54,y+66,216);}
     }
     document.body.appendChild(trail);
     revealPaws();
@@ -112,20 +116,21 @@
   var ptrail=null,pets=[];
   function buildPets(){
     if(ptrail){ptrail.remove();ptrail=null;pets=[];}
-    if(window.innerWidth<1000) return;
+    if(window.innerWidth<360) return;
+    var mob=window.innerWidth<768;
     var ASPECT=[700/336,882/438,822/318,828/344,694/342,868/376];
-    var figW=window.innerWidth<1280?108:128;
+    var figW=mob?64:(window.innerWidth<1280?108:128);
     var gutter=(window.innerWidth-1200)/2;
     var colW=Math.max(figW+26,gutter+figW);
     ptrail=document.createElement('div');ptrail.className='pets-trail';
     ptrail.style.width=colW+'px';
     var docH=document.body.scrollHeight;ptrail.style.height=docH+'px';
-    var y=120,i=0;
+    var y=mob?90:120,i=0;
     while(y < docH-180){
       var idx=i%6;
       var h=figW*ASPECT[idx];
       var altX=(i%2===0)?0:14;
-      var x=Math.min(altX, gutter - figW - 12);
+      var x=mob?(-Math.round(figW*0.42)):Math.min(altX, gutter - figW - 12);
       var f=document.createElement('div');f.className='pet-fig';
       f.style.top=y+'px';f.style.left=x+'px';f.style.width=figW+'px';f.style.zIndex=String(100-(i%6));
       f.dataset.y=(y+h*0.45);
@@ -146,6 +151,7 @@
 
   var CONTENT_SEL='img,svg,picture,video,canvas,p,h1,h2,h3,h4,h5,h6,a,span,li,button,label,strong,em,b,input,textarea,select,iframe,.footer,.stats,.svc-icon,.num,.stars,.badge,.float-card,.sig';
   function hidePets(){
+    var sel=window.innerWidth<768?'img,picture,video,canvas,iframe,.footer,.stats':CONTENT_SEL;
     for(var i=0;i<pets.length;i++){var p=pets[i];
       if(!p.classList.contains('show')){continue;}
       var r=p.getBoundingClientRect();
@@ -157,7 +163,7 @@
         var y=r.top+r.height*pts[k][1];
         if(y<0||y>window.innerHeight-1||x<0||x>window.innerWidth-1){continue;}
         var el=document.elementFromPoint(x,y);
-        if(el && el.closest && el.closest(CONTENT_SEL)){blocked=true;break;}
+        if(el && el.closest && el.closest(sel)){blocked=true;break;}
       }
       p.classList.toggle('gone',blocked);
     }
