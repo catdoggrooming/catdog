@@ -102,9 +102,42 @@
     }
   }
   var ticking=false;
-  window.addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(function(){revealPaws();ticking=false;});ticking=true;}},{passive:true});
-  var rsz;window.addEventListener('resize',function(){clearTimeout(rsz);rsz=setTimeout(buildTrail,250);});
-  window.addEventListener('load',buildTrail);
+  window.addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(function(){revealPaws();revealPets();ticking=false;});ticking=true;}},{passive:true});
+  var rsz;window.addEventListener('resize',function(){clearTimeout(rsz);rsz=setTimeout(function(){buildTrail();buildPets();},250);});
+  window.addEventListener('load',function(){buildTrail();buildPets();});
+
+
+  /* ---------- Left pets trail (cute dogs reveal on scroll) ---------- */
+  var PETS=['images/pet1.png','images/pet2.png','images/pet3.png','images/pet4.png','images/pet5.png','images/pet6.png'];
+  var ptrail=null,pets=[];
+  function buildPets(){
+    if(ptrail){ptrail.remove();ptrail=null;pets=[];}
+    if(window.innerWidth<1100) return;
+    var gutter=(window.innerWidth-1200)/2;
+    var colW=Math.max(150,gutter+70);
+    ptrail=document.createElement('div');ptrail.className='pets-trail';
+    ptrail.style.width=colW+'px';
+    var docH=document.body.scrollHeight;ptrail.style.height=docH+'px';
+    var figW=Math.min(150,colW*0.82);
+    var step=540,start=520,count=Math.floor((docH-start-220)/step);
+    for(var i=0;i<count;i++){
+      var y=start+i*step;
+      var side=(i%2===0)?0.05:0.30;
+      var f=document.createElement('div');f.className='pet-fig';
+      f.style.top=y+'px';f.style.left=(colW*side)+'px';f.style.width=figW+'px';
+      f.dataset.y=y;
+      f.innerHTML='<img src="'+PETS[i%PETS.length]+'" alt="">';
+      ptrail.appendChild(f);pets.push(f);
+    }
+    document.body.appendChild(ptrail);
+    revealPets();
+  }
+  function revealPets(){
+    var trig=window.scrollY+window.innerHeight*0.85;
+    for(var i=0;i<pets.length;i++){var p=pets[i];
+      if(!p.classList.contains('show') && trig>+p.dataset.y){p.classList.add('show');}
+    }
+  }
 
   /* ---------- Intro realistic lick ---------- */
   var intro=document.getElementById('intro');
