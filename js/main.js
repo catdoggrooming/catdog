@@ -112,7 +112,7 @@
 
 
   /* ---------- Left pets trail (cute dogs reveal on scroll) ---------- */
-  var PETS=['images/pet1.png','images/pet2.png','images/pet3.png','images/pet4.png','images/pet5.png','images/pet6.png'];
+  var PETS=['images/pet1.webp','images/pet2.webp','images/pet3.webp','images/pet4.webp','images/pet5.webp','images/pet6.webp'];
   var ptrail=null,pets=[];
   function buildPets(){
     if(ptrail){ptrail.remove();ptrail=null;pets=[];}
