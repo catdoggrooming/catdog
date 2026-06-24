@@ -1,14 +1,14 @@
 # CatDog Grooming Salon
 
-Site bilíngue (EN/PT) do CatDog Grooming Salon — banho e tosa de cães e gatos em Lowell, MA.
+Site bilíngue (EN/PT) do CatDog Grooming Salon, banho e tosa de cães e gatos em Lowell, MA.
 
 Site estático (HTML, CSS, JS puro). Deploy automático na Vercel a cada push.
 
 ## Páginas
-- `index.html` — Home
-- `services.html` — Serviços
-- `about.html` — Sobre
-- `contact.html` — Contato e agendamento
+- `index.html`, Home
+- `services.html`, Serviços
+- `about.html`, Sobre
+- `contact.html`, Contato e agendamento
 
 ## Recursos
 - Alternância de idioma EN/PT com persistência
