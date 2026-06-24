@@ -104,7 +104,7 @@
   var ticking=false;
   window.addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(function(){revealPaws();revealPets();hidePets();ticking=false;});ticking=true;}},{passive:true});
   var rsz;window.addEventListener('resize',function(){clearTimeout(rsz);rsz=setTimeout(function(){buildTrail();buildPets();},250);});
-  window.addEventListener('load',function(){buildTrail();buildPets();});
+  window.addEventListener('load',function(){buildTrail();buildPets();setTimeout(hidePets,1500);setTimeout(hidePets,2300);});
 
 
   /* ---------- Left pets trail (cute dogs reveal on scroll) ---------- */
@@ -115,7 +115,8 @@
     if(window.innerWidth<1000) return;
     var ASPECT=[700/336,882/438,822/318,828/344,694/342,868/376];
     var figW=window.innerWidth<1280?108:128;
-    var colW=figW+26;
+    var gutter=(window.innerWidth-1200)/2;
+    var colW=Math.max(figW+26,gutter+figW);
     ptrail=document.createElement('div');ptrail.className='pets-trail';
     ptrail.style.width=colW+'px';
     var docH=document.body.scrollHeight;ptrail.style.height=docH+'px';
@@ -123,7 +124,8 @@
     while(y < docH-180){
       var idx=i%6;
       var h=figW*ASPECT[idx];
-      var x=(i%2===0)?2:18;
+      var altX=(i%2===0)?0:14;
+      var x=Math.min(altX, gutter - figW - 12);
       var f=document.createElement('div');f.className='pet-fig';
       f.style.top=y+'px';f.style.left=x+'px';f.style.width=figW+'px';f.style.zIndex=String(100-(i%6));
       f.dataset.y=(y+h*0.45);
@@ -142,7 +144,7 @@
   }
 
 
-  var CONTENT_SEL='img,svg,picture,video,canvas,p,h1,h2,h3,h4,h5,h6,a,span,li,button,label,strong,em,b,input,textarea,select,iframe,.svc-icon,.num,.stars,.badge,.float-card,.sig';
+  var CONTENT_SEL='img,svg,picture,video,canvas,p,h1,h2,h3,h4,h5,h6,a,span,li,button,label,strong,em,b,input,textarea,select,iframe,.footer,.stats,.svc-icon,.num,.stars,.badge,.float-card,.sig';
   function hidePets(){
     for(var i=0;i<pets.length;i++){var p=pets[i];
       if(!p.classList.contains('show')){continue;}
