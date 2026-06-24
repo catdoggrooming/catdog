@@ -333,10 +333,10 @@ html.intro-on .intro{display:block;position:fixed;inset:0;z-index:9999;overflow:
 
 /* ===== Left pets trail (scroll reveal) ===== */
 .pets-trail{position:absolute;top:0;left:0;pointer-events:none;z-index:2}
-.pet-fig{position:absolute;opacity:0;transform:translateX(-28px) translateY(12px);
-  transition:opacity .7s var(--ease),transform .7s var(--ease);mix-blend-mode:multiply}
-.pet-fig.show{opacity:.72;transform:none}
-.pet-fig img{width:100%;display:block}
+.pet-fig{position:absolute;opacity:0;transform:translateX(-26px) translateY(10px) scale(.92);
+  transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.pet-fig.show{opacity:1;transform:none}
+.pet-fig img{width:100%;display:block;filter:drop-shadow(0 6px 9px rgba(44,34,24,.12))}
 @media(max-width:1099px){.pets-trail{display:none}}
 
 /* ===== Bigger, closer intro dog on desktop ===== */

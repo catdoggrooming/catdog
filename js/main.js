@@ -112,22 +112,24 @@
   var ptrail=null,pets=[];
   function buildPets(){
     if(ptrail){ptrail.remove();ptrail=null;pets=[];}
-    if(window.innerWidth<1100) return;
-    var gutter=(window.innerWidth-1200)/2;
-    var colW=Math.max(150,gutter+70);
+    if(window.innerWidth<1000) return;
+    var ASPECT=[700/336,882/438,822/318,828/344,694/342,868/376];
+    var figW=window.innerWidth<1280?108:128;
+    var colW=figW+26;
     ptrail=document.createElement('div');ptrail.className='pets-trail';
     ptrail.style.width=colW+'px';
     var docH=document.body.scrollHeight;ptrail.style.height=docH+'px';
-    var figW=Math.min(150,colW*0.82);
-    var step=540,start=520,count=Math.floor((docH-start-220)/step);
-    for(var i=0;i<count;i++){
-      var y=start+i*step;
-      var side=(i%2===0)?0.05:0.30;
+    var y=120,i=0;
+    while(y < docH-180){
+      var idx=i%6;
+      var h=figW*ASPECT[idx];
+      var x=(i%2===0)?2:18;
       var f=document.createElement('div');f.className='pet-fig';
-      f.style.top=y+'px';f.style.left=(colW*side)+'px';f.style.width=figW+'px';
-      f.dataset.y=y;
-      f.innerHTML='<img src="'+PETS[i%PETS.length]+'" alt="">';
+      f.style.top=y+'px';f.style.left=x+'px';f.style.width=figW+'px';f.style.zIndex=String(100-(i%6));
+      f.dataset.y=(y+h*0.45);
+      f.innerHTML='<img src="'+PETS[idx]+'" alt="">';
       ptrail.appendChild(f);pets.push(f);
+      y += h*0.80; i++;
     }
     document.body.appendChild(ptrail);
     revealPets();
