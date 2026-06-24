@@ -315,8 +315,7 @@ section{position:relative}
   transition:opacity .6s var(--ease),transform .6s var(--ease)}
 .pet-fig.show{opacity:.32;transform:none}
 .pet-fig img{width:100%;display:block;filter:drop-shadow(0 6px 9px rgba(44,34,24,.12))}
-.pet-fig.show.dim{opacity:.14}
-.pet-fig.dim img{filter:none}
+.pet-fig.show.gone{opacity:0}
 @media(max-width:1099px){.pets-trail{display:none}}
 
 12%{opacity:1}55%{transform:scale(2.05)}100%{transform:scale(3.1)}}

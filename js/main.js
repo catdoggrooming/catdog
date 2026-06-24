@@ -102,7 +102,7 @@
     }
   }
   var ticking=false;
-  window.addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(function(){revealPaws();revealPets();dimPets();ticking=false;});ticking=true;}},{passive:true});
+  window.addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(function(){revealPaws();revealPets();hidePets();ticking=false;});ticking=true;}},{passive:true});
   var rsz;window.addEventListener('resize',function(){clearTimeout(rsz);rsz=setTimeout(function(){buildTrail();buildPets();},250);});
   window.addEventListener('load',function(){buildTrail();buildPets();});
 
@@ -132,7 +132,7 @@
       y += h*0.80; i++;
     }
     document.body.appendChild(ptrail);
-    revealPets();dimPets();
+    revealPets();hidePets();
   }
   function revealPets(){
     var trig=window.scrollY+window.innerHeight*0.85;
@@ -142,16 +142,22 @@
   }
 
 
-  function dimPets(){
+  var CONTENT_SEL='img,svg,picture,video,canvas,p,h1,h2,h3,h4,h5,h6,a,span,li,button,label,strong,em,b,input,textarea,select,iframe,.svc-icon,.num,.stars,.badge,.float-card,.sig';
+  function hidePets(){
     for(var i=0;i<pets.length;i++){var p=pets[i];
       if(!p.classList.contains('show')){continue;}
       var r=p.getBoundingClientRect();
-      if(r.bottom<0||r.top>window.innerHeight){continue;}
-      var cy=Math.max(0,Math.min(window.innerHeight-1,r.top+r.height*0.5));
-      var el=document.elementFromPoint(r.left+r.width*0.5, cy);
-      var d=false;
-      if(el){ if(el.tagName==='IMG'){d=true;} else if(el.closest && el.closest('.footer,.stats,.cta-band,.map-wrap,picture,video')){d=true;} }
-      p.classList.toggle('dim',d);
+      if(r.bottom<0||r.top>window.innerHeight){p.classList.remove('gone');continue;}
+      var pts=[[0.5,0.5],[0.3,0.25],[0.7,0.25],[0.3,0.75],[0.7,0.75],[0.5,0.92]];
+      var blocked=false;
+      for(var k=0;k<pts.length;k++){
+        var x=r.left+r.width*pts[k][0];
+        var y=r.top+r.height*pts[k][1];
+        if(y<0||y>window.innerHeight-1||x<0||x>window.innerWidth-1){continue;}
+        var el=document.elementFromPoint(x,y);
+        if(el && el.closest && el.closest(CONTENT_SEL)){blocked=true;break;}
+      }
+      p.classList.toggle('gone',blocked);
     }
   }
 
