@@ -106,9 +106,9 @@
     }
   }
   var ticking=false;
-  window.addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(function(){revealPaws();revealPets();hidePets();ticking=false;});ticking=true;}},{passive:true});
-  var rsz;window.addEventListener('resize',function(){clearTimeout(rsz);rsz=setTimeout(function(){buildTrail();buildPets();},250);});
-  window.addEventListener('load',function(){buildTrail();buildPets();setTimeout(hidePets,1500);setTimeout(hidePets,2300);});
+  window.addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(function(){revealPaws();ticking=false;});ticking=true;}},{passive:true});
+  var rsz;window.addEventListener('resize',function(){clearTimeout(rsz);rsz=setTimeout(function(){buildTrail();},250);});
+  window.addEventListener('load',function(){buildTrail();});
 
 
   /* ---------- Left pets trail (cute dogs reveal on scroll) ---------- */
