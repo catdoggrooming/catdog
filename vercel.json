@@ -101,6 +101,36 @@
       "source": "/taiza",
       "destination": "/about",
       "permanent": true
+    },
+    {
+      "source": "/services/:path+",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/pet-grooming/:path*",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:path*",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "headers": [
