@@ -15,6 +15,7 @@ CatDog Grooming Salon provides professional pet grooming for dogs and cats in Lo
 - [Home](https://catdogsalon.com/): overview, services, reviews, booking
 - [Services](https://catdogsalon.com/services): full list of grooming services for dogs and cats
 - [About](https://catdogsalon.com/about): story, owner Taiza Silva, values
+- [Blog](https://catdogsalon.com/blog): 12 grooming guides and answers (dog & cat care, prices, frequency, teeth cleaning, seasonal tips)
 - [FAQ](https://catdogsalon.com/faq): common questions, prices guidance, hours, what to expect
 - [Contact](https://catdogsalon.com/contact): address, phone, WhatsApp, booking form, map
 
