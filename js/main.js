@@ -180,5 +180,22 @@
 
   /* ---------- Contact form (demo) ---------- */
   var form=document.getElementById('bookForm');
-  if(form){form.addEventListener('submit',function(e){e.preventDefault();var ok=document.getElementById('formMsg');if(ok)ok.style.display='block';form.reset();});}
+  if(form){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var ok=document.getElementById('formMsg'), err=document.getElementById('formErr');
+      var btn=form.querySelector('button[type="submit"]');
+      if(ok)ok.style.display='none'; if(err)err.style.display='none';
+      var data={}; new FormData(form).forEach(function(v,k){data[k]=v;});
+      if(btn){btn.disabled=true;btn.style.opacity='.7';}
+      fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+        .then(function(r){return r.ok;})
+        .then(function(success){
+          if(success){ if(ok)ok.style.display='block'; form.reset(); }
+          else { if(err)err.style.display='block'; }
+        })
+        .catch(function(){ if(err)err.style.display='block'; })
+        .then(function(){ if(btn){btn.disabled=false;btn.style.opacity='1';} });
+    });
+  }
 })();
