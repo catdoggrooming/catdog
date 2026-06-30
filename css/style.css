@@ -398,3 +398,7 @@ html{overflow-x:hidden}
 .info-card:hover{transform:translateX(6px);box-shadow:var(--shadow)}
 .btn{position:relative;overflow:hidden}
 .btn-lg:hover{letter-spacing:.2px}
+
+/* ===== Portuguese typography harmony ===== */
+.lang-pt h1,.lang-pt h2,.lang-pt h3{text-wrap:balance}
+.lang-pt p.lead,.lang-pt .sec-head p,.lang-pt .about-text p,.lang-pt .hero p{text-wrap:pretty}

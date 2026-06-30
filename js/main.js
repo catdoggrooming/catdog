@@ -12,6 +12,7 @@
     document.querySelectorAll('.lang-toggle button').forEach(function(b){
       b.classList.toggle('active',b.getAttribute('data-lang')===lang);
     });
+    document.querySelectorAll('[data-en-text]').forEach(function(el){el.textContent=el.getAttribute(lang==='pt'?'data-pt-text':'data-en-text');});
     document.querySelectorAll('[data-en-ph]').forEach(function(el){
       el.setAttribute('placeholder',el.getAttribute(lang==='pt'?'data-pt-ph':'data-en-ph'));
     });
