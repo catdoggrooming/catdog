@@ -68,11 +68,6 @@
       "permanent": true
     },
     {
-      "source": "/services/:path*",
-      "destination": "/services",
-      "permanent": true
-    },
-    {
       "source": "/prices",
       "destination": "/faq",
       "permanent": true
