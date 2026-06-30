@@ -95,7 +95,7 @@ section{position:relative}
 .kicker.coral{background:#E6DEF5;color:var(--coral-deep)}
 .kicker.teal{background:#E8E1F7;color:var(--teal-deep)}
 .hero h1{font-size:clamp(2.6rem,5.4vw,4.3rem);margin-bottom:20px}
-.hero h1 .hl{color:var(--amber-deep);position:relative;white-space:nowrap}
+.hero h1 .hl{color:#E9C74D;position:relative;white-space:nowrap}
 .hero h1 .hl-coral{color:var(--coral)}
 .hero p.lead{font-size:1.2rem;color:var(--ink-soft);max-width:520px;margin-bottom:30px}
 .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:30px}
