@@ -21,8 +21,8 @@ module.exports = async (req, res) => {
       return;
     }
 
-    const KEY = process.env.RESEND_API_KEY || 're_WVR9eYTT_CSZ7fiEKkFpy3zjntV7pAYJT';
-    const TO = process.env.CONTACT_TO || 'sitecdog@gmail.com';
+    const KEY = process.env.RESEND_API_KEY || 're_WcSNUcB6_JfstRMo35QyPCgjpTa8m3afy';
+    const TO = process.env.CONTACT_TO || 'catdoggroomingsalonusa@gmail.com';
 
     const html = `
       <div style="font-family:Arial,sans-serif;color:#2a2440">
