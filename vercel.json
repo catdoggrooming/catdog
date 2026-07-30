@@ -121,6 +121,61 @@
       "source": "/pet-grooming/:path*",
       "destination": "/services",
       "permanent": true
+    },
+    {
+      "source": "/areas",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/service-area",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/areas-we-serve",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/locations",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/near-me",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-near-me",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/chelmsford",
+      "destination": "/dog-grooming-chelmsford-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dracut",
+      "destination": "/dog-grooming-dracut-ma",
+      "permanent": true
+    },
+    {
+      "source": "/tewksbury",
+      "destination": "/dog-grooming-tewksbury-ma",
+      "permanent": true
+    },
+    {
+      "source": "/billerica",
+      "destination": "/dog-grooming-billerica-ma",
+      "permanent": true
+    },
+    {
+      "source": "/westford",
+      "destination": "/dog-grooming-westford-ma",
+      "permanent": true
     }
   ],
   "headers": [
