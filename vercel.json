@@ -176,6 +176,306 @@
       "source": "/westford",
       "destination": "/dog-grooming-westford-ma",
       "permanent": true
+    },
+    {
+      "source": "/lowell",
+      "destination": "/dog-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/lowell-ma",
+      "destination": "/dog-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-lowell",
+      "destination": "/dog-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/grooming-lowell",
+      "destination": "/dog-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pet-grooming-lowell",
+      "destination": "/dog-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dracut-ma",
+      "destination": "/dog-grooming-dracut-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-dracut",
+      "destination": "/dog-grooming-dracut-ma",
+      "permanent": true
+    },
+    {
+      "source": "/grooming-dracut",
+      "destination": "/dog-grooming-dracut-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pet-grooming-dracut",
+      "destination": "/dog-grooming-dracut-ma",
+      "permanent": true
+    },
+    {
+      "source": "/chelmsford-ma",
+      "destination": "/dog-grooming-chelmsford-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-chelmsford",
+      "destination": "/dog-grooming-chelmsford-ma",
+      "permanent": true
+    },
+    {
+      "source": "/grooming-chelmsford",
+      "destination": "/dog-grooming-chelmsford-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pet-grooming-chelmsford",
+      "destination": "/dog-grooming-chelmsford-ma",
+      "permanent": true
+    },
+    {
+      "source": "/tewksbury-ma",
+      "destination": "/dog-grooming-tewksbury-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-tewksbury",
+      "destination": "/dog-grooming-tewksbury-ma",
+      "permanent": true
+    },
+    {
+      "source": "/grooming-tewksbury",
+      "destination": "/dog-grooming-tewksbury-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pet-grooming-tewksbury",
+      "destination": "/dog-grooming-tewksbury-ma",
+      "permanent": true
+    },
+    {
+      "source": "/billerica-ma",
+      "destination": "/dog-grooming-billerica-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-billerica",
+      "destination": "/dog-grooming-billerica-ma",
+      "permanent": true
+    },
+    {
+      "source": "/grooming-billerica",
+      "destination": "/dog-grooming-billerica-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pet-grooming-billerica",
+      "destination": "/dog-grooming-billerica-ma",
+      "permanent": true
+    },
+    {
+      "source": "/westford-ma",
+      "destination": "/dog-grooming-westford-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-westford",
+      "destination": "/dog-grooming-westford-ma",
+      "permanent": true
+    },
+    {
+      "source": "/grooming-westford",
+      "destination": "/dog-grooming-westford-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pet-grooming-westford",
+      "destination": "/dog-grooming-westford-ma",
+      "permanent": true
+    },
+    {
+      "source": "/tyngsborough",
+      "destination": "/dog-grooming-tyngsborough-ma",
+      "permanent": true
+    },
+    {
+      "source": "/tyngsborough-ma",
+      "destination": "/dog-grooming-tyngsborough-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-tyngsborough",
+      "destination": "/dog-grooming-tyngsborough-ma",
+      "permanent": true
+    },
+    {
+      "source": "/grooming-tyngsborough",
+      "destination": "/dog-grooming-tyngsborough-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pet-grooming-tyngsborough",
+      "destination": "/dog-grooming-tyngsborough-ma",
+      "permanent": true
+    },
+    {
+      "source": "/andover",
+      "destination": "/dog-grooming-andover-ma",
+      "permanent": true
+    },
+    {
+      "source": "/andover-ma",
+      "destination": "/dog-grooming-andover-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-andover",
+      "destination": "/dog-grooming-andover-ma",
+      "permanent": true
+    },
+    {
+      "source": "/grooming-andover",
+      "destination": "/dog-grooming-andover-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pet-grooming-andover",
+      "destination": "/dog-grooming-andover-ma",
+      "permanent": true
+    },
+    {
+      "source": "/north-andover",
+      "destination": "/dog-grooming-north-andover-ma",
+      "permanent": true
+    },
+    {
+      "source": "/north-andover-ma",
+      "destination": "/dog-grooming-north-andover-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-north-andover",
+      "destination": "/dog-grooming-north-andover-ma",
+      "permanent": true
+    },
+    {
+      "source": "/grooming-north-andover",
+      "destination": "/dog-grooming-north-andover-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pet-grooming-north-andover",
+      "destination": "/dog-grooming-north-andover-ma",
+      "permanent": true
+    },
+    {
+      "source": "/methuen",
+      "destination": "/dog-grooming-methuen-ma",
+      "permanent": true
+    },
+    {
+      "source": "/methuen-ma",
+      "destination": "/dog-grooming-methuen-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-methuen",
+      "destination": "/dog-grooming-methuen-ma",
+      "permanent": true
+    },
+    {
+      "source": "/grooming-methuen",
+      "destination": "/dog-grooming-methuen-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pet-grooming-methuen",
+      "destination": "/dog-grooming-methuen-ma",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington",
+      "destination": "/dog-grooming-wilmington-ma",
+      "permanent": true
+    },
+    {
+      "source": "/wilmington-ma",
+      "destination": "/dog-grooming-wilmington-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-wilmington",
+      "destination": "/dog-grooming-wilmington-ma",
+      "permanent": true
+    },
+    {
+      "source": "/grooming-wilmington",
+      "destination": "/dog-grooming-wilmington-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pet-grooming-wilmington",
+      "destination": "/dog-grooming-wilmington-ma",
+      "permanent": true
+    },
+    {
+      "source": "/littleton",
+      "destination": "/dog-grooming-littleton-ma",
+      "permanent": true
+    },
+    {
+      "source": "/littleton-ma",
+      "destination": "/dog-grooming-littleton-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-littleton",
+      "destination": "/dog-grooming-littleton-ma",
+      "permanent": true
+    },
+    {
+      "source": "/grooming-littleton",
+      "destination": "/dog-grooming-littleton-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pet-grooming-littleton",
+      "destination": "/dog-grooming-littleton-ma",
+      "permanent": true
+    },
+    {
+      "source": "/carlisle",
+      "destination": "/dog-grooming-carlisle-ma",
+      "permanent": true
+    },
+    {
+      "source": "/carlisle-ma",
+      "destination": "/dog-grooming-carlisle-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-carlisle",
+      "destination": "/dog-grooming-carlisle-ma",
+      "permanent": true
+    },
+    {
+      "source": "/grooming-carlisle",
+      "destination": "/dog-grooming-carlisle-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pet-grooming-carlisle",
+      "destination": "/dog-grooming-carlisle-ma",
+      "permanent": true
     }
   ],
   "headers": [
