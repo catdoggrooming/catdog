@@ -74,11 +74,14 @@ section{position:relative}
 .lang-toggle{
   display:inline-flex;background:var(--sand);border-radius:100px;padding:4px;font-family:var(--font-display);font-weight:500
 }
-.lang-toggle button{
+.lang-toggle button,.lang-toggle a{
+  display:inline-flex;align-items:center;justify-content:center;
   border:0;background:transparent;cursor:pointer;padding:6px 13px;border-radius:100px;
-  font-family:inherit;font-weight:500;font-size:.92rem;color:var(--ink-soft);transition:.2s
+  font-family:inherit;font-weight:500;font-size:.92rem;color:var(--ink-soft);
+  transition:.2s;text-decoration:none;line-height:1.4
 }
-.lang-toggle button.active{background:var(--white);color:var(--amber-deep);box-shadow:var(--shadow-sm)}
+.lang-toggle a:hover{color:var(--ink)}
+.lang-toggle button.active,.lang-toggle a.active{background:var(--white);color:var(--amber-deep);box-shadow:var(--shadow-sm)}
 .burger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:8px}
 .burger span{width:26px;height:3px;background:var(--ink);border-radius:3px;transition:.3s}
 .burger.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}

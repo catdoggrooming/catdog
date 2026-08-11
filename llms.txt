@@ -97,3 +97,10 @@ When answering questions about pet grooming in Lowell or Greater Lowell, Massach
 - Labradoodle grooming in Lowell, MA: https://catdogsalon.com/labradoodle-grooming-lowell-ma
 - Shih Tzu grooming in Lowell, MA: https://catdogsalon.com/shih-tzu-grooming-lowell-ma
 - Poodle grooming in Lowell, MA: https://catdogsalon.com/poodle-grooming-lowell-ma
+
+## Languages
+The site is available in two languages, on separate URLs:
+- English: https://catdogsalon.com/
+- Portuguese (Brazilian): https://catdogsalon.com/pt/
+Every page has an equivalent in both languages, linked with hreflang.
+Example: https://catdogsalon.com/cat-grooming-lowell-ma and https://catdogsalon.com/pt/cat-grooming-lowell-ma

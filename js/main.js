@@ -2,26 +2,14 @@
 (function(){
   'use strict';
 
-  /* ---------- Language ---------- */
-  var saved=(function(){try{return localStorage.getItem('catdogLang');}catch(e){return null;}})();
-  function setLang(lang){
-    var html=document.documentElement;
-    html.classList.remove('lang-en','lang-pt');
-    html.classList.add('lang-'+lang);
-    html.setAttribute('lang',lang);
-    document.querySelectorAll('.lang-toggle button').forEach(function(b){
-      b.classList.toggle('active',b.getAttribute('data-lang')===lang);
-    });
-    document.querySelectorAll('[data-en-text]').forEach(function(el){el.textContent=el.getAttribute(lang==='pt'?'data-pt-text':'data-en-text');});
-    document.querySelectorAll('[data-en-ph]').forEach(function(el){
-      el.setAttribute('placeholder',el.getAttribute(lang==='pt'?'data-pt-ph':'data-en-ph'));
-    });
-    try{localStorage.setItem('catdogLang',lang);}catch(e){}
-  }
-  setLang(saved==='pt'?'pt':'en');
-  document.querySelectorAll('.lang-toggle button').forEach(function(b){
-    b.addEventListener('click',function(){setLang(b.getAttribute('data-lang'));});
-  });
+  /* ---------- Language ----------
+   EN vive em / e PT em /pt/. O seletor sao links reais, entao aqui nao
+   trocamos mais classes nem o atributo lang: quem manda e a URL servida.
+   Guardamos so a preferencia, para uso futuro em sugestoes. */
+  try{
+    var cur=document.documentElement.getAttribute('lang')||'en';
+    localStorage.setItem('catdogLang',cur.toLowerCase().indexOf('pt')===0?'pt':'en');
+  }catch(e){}
 
   /* ---------- Header scroll ---------- */
   var header=document.getElementById('header');
@@ -113,7 +101,7 @@
 
 
   /* ---------- Left pets trail (cute dogs reveal on scroll) ---------- */
-  var PETS=['images/pet1.webp','images/pet2.webp','images/pet3.webp','images/pet4.webp','images/pet5.webp','images/pet6.webp'];
+  var PETS=['/images/pet1.webp','/images/pet2.webp','/images/pet3.webp','/images/pet4.webp','/images/pet5.webp','/images/pet6.webp'];
   var ptrail=null,pets=[];
   function buildPets(){
     if(ptrail){ptrail.remove();ptrail=null;pets=[];}

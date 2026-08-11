@@ -1,53 +1,904 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://catdogsalon.com/</loc><lastmod>2026-07-30</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://catdogsalon.com/dog-grooming-lowell-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
-  <url><loc>https://catdogsalon.com/cat-grooming-lowell-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
-  <url><loc>https://catdogsalon.com/dog-bath-lowell-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://catdogsalon.com/dog-nail-trim-lowell-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://catdogsalon.com/dog-teeth-cleaning-lowell-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://catdogsalon.com/dog-daycare-lowell-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://catdogsalon.com/long-hair-cat-grooming-lowell-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://catdogsalon.com/cat-grooming-dracut-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://catdogsalon.com/cat-grooming-chelmsford-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://catdogsalon.com/doodle-grooming-lowell-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://catdogsalon.com/goldendoodle-grooming-lowell-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://catdogsalon.com/labradoodle-grooming-lowell-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://catdogsalon.com/shih-tzu-grooming-lowell-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://catdogsalon.com/poodle-grooming-lowell-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://catdogsalon.com/services</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://catdogsalon.com/service-areas</loc><lastmod>2026-07-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://catdogsalon.com/contact</loc><lastmod>2026-07-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://catdogsalon.com/blog</loc><lastmod>2026-07-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://catdogsalon.com/faq</loc><lastmod>2026-07-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://catdogsalon.com/about</loc><lastmod>2026-06-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://catdogsalon.com/dog-grooming-chelmsford-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://catdogsalon.com/dog-grooming-dracut-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://catdogsalon.com/dog-grooming-tewksbury-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://catdogsalon.com/dog-grooming-billerica-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://catdogsalon.com/dog-grooming-westford-ma</loc><lastmod>2026-08-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://catdogsalon.com/blog/should-you-shave-your-dog-in-summer</loc><lastmod>2026-07-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://catdogsalon.com/blog/fleas-and-ticks-massachusetts-grooming-guide</loc><lastmod>2026-07-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://catdogsalon.com/blog/end-of-summer-shedding-dogs-august</loc><lastmod>2026-07-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://catdogsalon.com/blog/dog-summer-skin-allergies-hot-spots</loc><lastmod>2026-07-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://catdogsalon.com/blog/dog-friendly-parks-near-lowell-ma</loc><lastmod>2026-07-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://catdogsalon.com/blog/back-to-school-pet-grooming-routine</loc><lastmod>2026-07-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://catdogsalon.com/blog/choosing-a-dog-groomer-lowell-ma</loc><lastmod>2026-07-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/dog-deshedding-treatment-does-it-work</loc><lastmod>2026-07-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/how-to-prevent-and-remove-dog-matting</loc><lastmod>2026-07-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/dog-ear-cleaning-why-and-how-often</loc><lastmod>2026-07-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/grooming-senior-dogs-and-cats</loc><lastmod>2026-07-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/bath-vs-full-groom-which-does-your-pet-need</loc><lastmod>2026-07-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/seasonal-pet-grooming-tips-new-england</loc><lastmod>2026-06-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/puppy-first-haircut-stress-free-guide</loc><lastmod>2026-06-21</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/signs-your-cat-needs-professional-grooming</loc><lastmod>2026-06-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/keep-dog-coat-healthy-between-grooming</loc><lastmod>2026-06-17</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/dog-daycare-vs-pet-sitting</loc><lastmod>2026-06-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/why-regular-nail-trims-matter</loc><lastmod>2026-06-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/best-dog-grooming-styles-by-breed</loc><lastmod>2026-06-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/prepare-dog-first-grooming-appointment</loc><lastmod>2026-06-09</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/dog-teeth-cleaning-without-anesthesia</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/cat-grooming-guide-calm-and-clean</loc><lastmod>2026-06-05</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/dog-grooming-prices-lowell-ma</loc><lastmod>2026-06-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://catdogsalon.com/blog/how-often-should-you-groom-your-dog</loc><lastmod>2026-06-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://catdogsalon.com/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/about"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/about"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/about"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/about"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/cat-grooming-chelmsford-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/cat-grooming-chelmsford-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/cat-grooming-chelmsford-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/cat-grooming-chelmsford-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/cat-grooming-chelmsford-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/cat-grooming-chelmsford-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/cat-grooming-chelmsford-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/cat-grooming-chelmsford-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/cat-grooming-dracut-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/cat-grooming-dracut-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/cat-grooming-dracut-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/cat-grooming-dracut-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/cat-grooming-dracut-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/cat-grooming-dracut-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/cat-grooming-dracut-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/cat-grooming-dracut-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/cat-grooming-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/cat-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/cat-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/cat-grooming-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/cat-grooming-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/cat-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/cat-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/cat-grooming-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/contact"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/contact"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/dog-bath-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-bath-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-bath-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-bath-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/dog-bath-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-bath-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-bath-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-bath-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/dog-daycare-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-daycare-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-daycare-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-daycare-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/dog-daycare-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-daycare-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-daycare-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-daycare-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/dog-grooming-billerica-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-grooming-billerica-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-grooming-billerica-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-grooming-billerica-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/dog-grooming-billerica-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-grooming-billerica-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-grooming-billerica-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-grooming-billerica-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/dog-grooming-chelmsford-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-grooming-chelmsford-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-grooming-chelmsford-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-grooming-chelmsford-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/dog-grooming-chelmsford-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-grooming-chelmsford-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-grooming-chelmsford-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-grooming-chelmsford-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/dog-grooming-dracut-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-grooming-dracut-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-grooming-dracut-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-grooming-dracut-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/dog-grooming-dracut-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-grooming-dracut-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-grooming-dracut-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-grooming-dracut-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/dog-grooming-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-grooming-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/dog-grooming-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-grooming-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/dog-grooming-tewksbury-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-grooming-tewksbury-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-grooming-tewksbury-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-grooming-tewksbury-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/dog-grooming-tewksbury-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-grooming-tewksbury-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-grooming-tewksbury-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-grooming-tewksbury-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/dog-grooming-westford-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-grooming-westford-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-grooming-westford-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-grooming-westford-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/dog-grooming-westford-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-grooming-westford-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-grooming-westford-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-grooming-westford-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/dog-nail-trim-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-nail-trim-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-nail-trim-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-nail-trim-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/dog-nail-trim-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-nail-trim-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-nail-trim-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-nail-trim-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/dog-teeth-cleaning-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-teeth-cleaning-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-teeth-cleaning-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-teeth-cleaning-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/dog-teeth-cleaning-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/dog-teeth-cleaning-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/dog-teeth-cleaning-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/dog-teeth-cleaning-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/doodle-grooming-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/doodle-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/doodle-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/doodle-grooming-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/doodle-grooming-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/doodle-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/doodle-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/doodle-grooming-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/faq</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/faq"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/faq"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/faq</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/faq"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/faq"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/goldendoodle-grooming-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/goldendoodle-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/goldendoodle-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/goldendoodle-grooming-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/goldendoodle-grooming-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/goldendoodle-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/goldendoodle-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/goldendoodle-grooming-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/labradoodle-grooming-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/labradoodle-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/labradoodle-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/labradoodle-grooming-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/labradoodle-grooming-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/labradoodle-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/labradoodle-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/labradoodle-grooming-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/long-hair-cat-grooming-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/long-hair-cat-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/long-hair-cat-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/long-hair-cat-grooming-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/long-hair-cat-grooming-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/long-hair-cat-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/long-hair-cat-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/long-hair-cat-grooming-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/poodle-grooming-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/poodle-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/poodle-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/poodle-grooming-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/poodle-grooming-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/poodle-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/poodle-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/poodle-grooming-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/service-areas</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/service-areas"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/service-areas"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/service-areas"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/service-areas</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/service-areas"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/service-areas"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/service-areas"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/services"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/services"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/services"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/services"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/shih-tzu-grooming-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/shih-tzu-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/shih-tzu-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/shih-tzu-grooming-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/shih-tzu-grooming-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/shih-tzu-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/shih-tzu-grooming-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/shih-tzu-grooming-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/back-to-school-pet-grooming-routine</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/back-to-school-pet-grooming-routine"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/back-to-school-pet-grooming-routine"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/back-to-school-pet-grooming-routine"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/back-to-school-pet-grooming-routine</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/back-to-school-pet-grooming-routine"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/back-to-school-pet-grooming-routine"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/back-to-school-pet-grooming-routine"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/bath-vs-full-groom-which-does-your-pet-need</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/bath-vs-full-groom-which-does-your-pet-need"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/bath-vs-full-groom-which-does-your-pet-need"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/bath-vs-full-groom-which-does-your-pet-need"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/bath-vs-full-groom-which-does-your-pet-need</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/bath-vs-full-groom-which-does-your-pet-need"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/bath-vs-full-groom-which-does-your-pet-need"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/bath-vs-full-groom-which-does-your-pet-need"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/best-dog-grooming-styles-by-breed</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/best-dog-grooming-styles-by-breed"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/best-dog-grooming-styles-by-breed"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/best-dog-grooming-styles-by-breed"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/best-dog-grooming-styles-by-breed</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/best-dog-grooming-styles-by-breed"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/best-dog-grooming-styles-by-breed"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/best-dog-grooming-styles-by-breed"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/cat-grooming-guide-calm-and-clean</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/cat-grooming-guide-calm-and-clean"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/cat-grooming-guide-calm-and-clean"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/cat-grooming-guide-calm-and-clean"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/cat-grooming-guide-calm-and-clean</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/cat-grooming-guide-calm-and-clean"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/cat-grooming-guide-calm-and-clean"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/cat-grooming-guide-calm-and-clean"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/choosing-a-dog-groomer-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/choosing-a-dog-groomer-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/choosing-a-dog-groomer-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/choosing-a-dog-groomer-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/choosing-a-dog-groomer-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/choosing-a-dog-groomer-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/choosing-a-dog-groomer-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/choosing-a-dog-groomer-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/dog-daycare-vs-pet-sitting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/dog-daycare-vs-pet-sitting"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/dog-daycare-vs-pet-sitting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/dog-daycare-vs-pet-sitting"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/dog-daycare-vs-pet-sitting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/dog-daycare-vs-pet-sitting"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/dog-daycare-vs-pet-sitting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/dog-daycare-vs-pet-sitting"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/dog-deshedding-treatment-does-it-work</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/dog-deshedding-treatment-does-it-work"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/dog-deshedding-treatment-does-it-work"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/dog-deshedding-treatment-does-it-work"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/dog-deshedding-treatment-does-it-work</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/dog-deshedding-treatment-does-it-work"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/dog-deshedding-treatment-does-it-work"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/dog-deshedding-treatment-does-it-work"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/dog-ear-cleaning-why-and-how-often</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/dog-ear-cleaning-why-and-how-often"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/dog-ear-cleaning-why-and-how-often"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/dog-ear-cleaning-why-and-how-often"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/dog-ear-cleaning-why-and-how-often</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/dog-ear-cleaning-why-and-how-often"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/dog-ear-cleaning-why-and-how-often"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/dog-ear-cleaning-why-and-how-often"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/dog-friendly-parks-near-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/dog-friendly-parks-near-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/dog-friendly-parks-near-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/dog-friendly-parks-near-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/dog-friendly-parks-near-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/dog-friendly-parks-near-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/dog-friendly-parks-near-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/dog-friendly-parks-near-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/dog-grooming-prices-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/dog-grooming-prices-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/dog-grooming-prices-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/dog-grooming-prices-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/dog-grooming-prices-lowell-ma</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/dog-grooming-prices-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/dog-grooming-prices-lowell-ma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/dog-grooming-prices-lowell-ma"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/dog-summer-skin-allergies-hot-spots</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/dog-summer-skin-allergies-hot-spots"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/dog-summer-skin-allergies-hot-spots"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/dog-summer-skin-allergies-hot-spots"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/dog-summer-skin-allergies-hot-spots</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/dog-summer-skin-allergies-hot-spots"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/dog-summer-skin-allergies-hot-spots"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/dog-summer-skin-allergies-hot-spots"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/dog-teeth-cleaning-without-anesthesia</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/dog-teeth-cleaning-without-anesthesia"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/dog-teeth-cleaning-without-anesthesia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/dog-teeth-cleaning-without-anesthesia"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/dog-teeth-cleaning-without-anesthesia</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/dog-teeth-cleaning-without-anesthesia"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/dog-teeth-cleaning-without-anesthesia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/dog-teeth-cleaning-without-anesthesia"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/end-of-summer-shedding-dogs-august</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/end-of-summer-shedding-dogs-august"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/end-of-summer-shedding-dogs-august"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/end-of-summer-shedding-dogs-august"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/end-of-summer-shedding-dogs-august</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/end-of-summer-shedding-dogs-august"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/end-of-summer-shedding-dogs-august"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/end-of-summer-shedding-dogs-august"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/fleas-and-ticks-massachusetts-grooming-guide</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/fleas-and-ticks-massachusetts-grooming-guide"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/fleas-and-ticks-massachusetts-grooming-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/fleas-and-ticks-massachusetts-grooming-guide"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/fleas-and-ticks-massachusetts-grooming-guide</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/fleas-and-ticks-massachusetts-grooming-guide"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/fleas-and-ticks-massachusetts-grooming-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/fleas-and-ticks-massachusetts-grooming-guide"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/grooming-senior-dogs-and-cats</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/grooming-senior-dogs-and-cats"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/grooming-senior-dogs-and-cats"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/grooming-senior-dogs-and-cats"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/grooming-senior-dogs-and-cats</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/grooming-senior-dogs-and-cats"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/grooming-senior-dogs-and-cats"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/grooming-senior-dogs-and-cats"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/how-often-should-you-groom-your-dog</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/how-often-should-you-groom-your-dog"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/how-often-should-you-groom-your-dog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/how-often-should-you-groom-your-dog"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/how-often-should-you-groom-your-dog</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/how-often-should-you-groom-your-dog"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/how-often-should-you-groom-your-dog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/how-often-should-you-groom-your-dog"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/how-to-prevent-and-remove-dog-matting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/how-to-prevent-and-remove-dog-matting"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/how-to-prevent-and-remove-dog-matting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/how-to-prevent-and-remove-dog-matting"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/how-to-prevent-and-remove-dog-matting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/how-to-prevent-and-remove-dog-matting"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/how-to-prevent-and-remove-dog-matting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/how-to-prevent-and-remove-dog-matting"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/keep-dog-coat-healthy-between-grooming</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/keep-dog-coat-healthy-between-grooming"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/keep-dog-coat-healthy-between-grooming"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/keep-dog-coat-healthy-between-grooming"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/keep-dog-coat-healthy-between-grooming</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/keep-dog-coat-healthy-between-grooming"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/keep-dog-coat-healthy-between-grooming"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/keep-dog-coat-healthy-between-grooming"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/prepare-dog-first-grooming-appointment</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/prepare-dog-first-grooming-appointment"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/prepare-dog-first-grooming-appointment"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/prepare-dog-first-grooming-appointment"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/prepare-dog-first-grooming-appointment</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/prepare-dog-first-grooming-appointment"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/prepare-dog-first-grooming-appointment"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/prepare-dog-first-grooming-appointment"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/puppy-first-haircut-stress-free-guide</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/puppy-first-haircut-stress-free-guide"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/puppy-first-haircut-stress-free-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/puppy-first-haircut-stress-free-guide"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/puppy-first-haircut-stress-free-guide</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/puppy-first-haircut-stress-free-guide"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/puppy-first-haircut-stress-free-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/puppy-first-haircut-stress-free-guide"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/seasonal-pet-grooming-tips-new-england</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/seasonal-pet-grooming-tips-new-england"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/seasonal-pet-grooming-tips-new-england"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/seasonal-pet-grooming-tips-new-england"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/seasonal-pet-grooming-tips-new-england</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/seasonal-pet-grooming-tips-new-england"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/seasonal-pet-grooming-tips-new-england"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/seasonal-pet-grooming-tips-new-england"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/should-you-shave-your-dog-in-summer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/should-you-shave-your-dog-in-summer"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/should-you-shave-your-dog-in-summer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/should-you-shave-your-dog-in-summer"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/should-you-shave-your-dog-in-summer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/should-you-shave-your-dog-in-summer"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/should-you-shave-your-dog-in-summer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/should-you-shave-your-dog-in-summer"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/signs-your-cat-needs-professional-grooming</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/signs-your-cat-needs-professional-grooming"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/signs-your-cat-needs-professional-grooming"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/signs-your-cat-needs-professional-grooming"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/signs-your-cat-needs-professional-grooming</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/signs-your-cat-needs-professional-grooming"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/signs-your-cat-needs-professional-grooming"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/signs-your-cat-needs-professional-grooming"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/blog/why-regular-nail-trims-matter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/why-regular-nail-trims-matter"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/why-regular-nail-trims-matter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/why-regular-nail-trims-matter"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://catdogsalon.com/pt/blog/why-regular-nail-trims-matter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catdogsalon.com/blog/why-regular-nail-trims-matter"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://catdogsalon.com/pt/blog/why-regular-nail-trims-matter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catdogsalon.com/blog/why-regular-nail-trims-matter"/>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

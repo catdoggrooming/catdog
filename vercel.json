@@ -333,6 +333,336 @@
       "permanent": true
     },
     {
+      "source": "/pt/home",
+      "destination": "/pt/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/index",
+      "destination": "/pt/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/book",
+      "destination": "/pt/contact",
+      "permanent": true
+    },
+    {
+      "source": "/pt/booking",
+      "destination": "/pt/contact",
+      "permanent": true
+    },
+    {
+      "source": "/pt/book-now",
+      "destination": "/pt/contact",
+      "permanent": true
+    },
+    {
+      "source": "/pt/appointment",
+      "destination": "/pt/contact",
+      "permanent": true
+    },
+    {
+      "source": "/pt/schedule",
+      "destination": "/pt/contact",
+      "permanent": true
+    },
+    {
+      "source": "/pt/location",
+      "destination": "/pt/contact",
+      "permanent": true
+    },
+    {
+      "source": "/pt/directions",
+      "destination": "/pt/contact",
+      "permanent": true
+    },
+    {
+      "source": "/pt/grooming",
+      "destination": "/pt/services",
+      "permanent": true
+    },
+    {
+      "source": "/pt/pet-grooming",
+      "destination": "/pt/services",
+      "permanent": true
+    },
+    {
+      "source": "/pt/prices",
+      "destination": "/pt/faq",
+      "permanent": true
+    },
+    {
+      "source": "/pt/pricing",
+      "destination": "/pt/faq",
+      "permanent": true
+    },
+    {
+      "source": "/pt/reviews",
+      "destination": "/pt/#reviews",
+      "permanent": true
+    },
+    {
+      "source": "/pt/testimonials",
+      "destination": "/pt/#reviews",
+      "permanent": true
+    },
+    {
+      "source": "/pt/team",
+      "destination": "/pt/about",
+      "permanent": true
+    },
+    {
+      "source": "/pt/taiza",
+      "destination": "/pt/about",
+      "permanent": true
+    },
+    {
+      "source": "/pt/about-us",
+      "destination": "/pt/about",
+      "permanent": true
+    },
+    {
+      "source": "/pt/contact-us",
+      "destination": "/pt/contact",
+      "permanent": true
+    },
+    {
+      "source": "/pt/areas",
+      "destination": "/pt/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/pt/service-area",
+      "destination": "/pt/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/pt/areas-we-serve",
+      "destination": "/pt/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/pt/locations",
+      "destination": "/pt/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/pt/near-me",
+      "destination": "/pt/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/pt/dog-grooming-near-me",
+      "destination": "/pt/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/pt/chelmsford",
+      "destination": "/pt/dog-grooming-chelmsford-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/dracut",
+      "destination": "/pt/dog-grooming-dracut-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tewksbury",
+      "destination": "/pt/dog-grooming-tewksbury-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/billerica",
+      "destination": "/pt/dog-grooming-billerica-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/westford",
+      "destination": "/pt/dog-grooming-westford-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/dog-grooming-in-lowell",
+      "destination": "/pt/dog-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/dog-grooming",
+      "destination": "/pt/dog-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/full-grooming",
+      "destination": "/pt/dog-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/cat-grooming-in-lowell",
+      "destination": "/pt/cat-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/cat-grooming",
+      "destination": "/pt/cat-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/dog-bath",
+      "destination": "/pt/dog-bath-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/bath",
+      "destination": "/pt/dog-bath-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/bath-and-ofuro",
+      "destination": "/pt/dog-bath-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/ofuro",
+      "destination": "/pt/dog-bath-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/nail-trim",
+      "destination": "/pt/dog-nail-trim-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/dog-nail-trim",
+      "destination": "/pt/dog-nail-trim-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/teeth-cleaning",
+      "destination": "/pt/dog-teeth-cleaning-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/dog-teeth-cleaning",
+      "destination": "/pt/dog-teeth-cleaning-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/dog-daycare",
+      "destination": "/pt/dog-daycare-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/daycare",
+      "destination": "/pt/dog-daycare-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/hygiene-grooming",
+      "destination": "/pt/dog-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/dog-grooming",
+      "destination": "/pt/dog-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/cat-grooming",
+      "destination": "/pt/cat-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/cat-groomer",
+      "destination": "/pt/cat-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/cat-groomer-near-me",
+      "destination": "/pt/cat-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/cat-grooming-near-me",
+      "destination": "/pt/cat-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/daycare",
+      "destination": "/pt/dog-daycare-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/dog-daycare",
+      "destination": "/pt/dog-daycare-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/dog-bath",
+      "destination": "/pt/dog-bath-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/bath",
+      "destination": "/pt/dog-bath-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/ofuro",
+      "destination": "/pt/dog-bath-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/nail-trim",
+      "destination": "/pt/dog-nail-trim-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/dog-nail-trim",
+      "destination": "/pt/dog-nail-trim-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/teeth-cleaning",
+      "destination": "/pt/dog-teeth-cleaning-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/dog-teeth-cleaning",
+      "destination": "/pt/dog-teeth-cleaning-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/doodle-grooming",
+      "destination": "/pt/doodle-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/goldendoodle-grooming",
+      "destination": "/pt/goldendoodle-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/labradoodle-grooming",
+      "destination": "/pt/labradoodle-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/poodle-grooming",
+      "destination": "/pt/poodle-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/shih-tzu-grooming",
+      "destination": "/pt/shih-tzu-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/long-hair-cat-grooming",
+      "destination": "/pt/long-hair-cat-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
       "source": "/services/:path+",
       "destination": "/services",
       "permanent": true
@@ -340,6 +670,11 @@
     {
       "source": "/pet-grooming/:path*",
       "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/pt/services/:path+",
+      "destination": "/pt/services",
       "permanent": true
     }
   ],
