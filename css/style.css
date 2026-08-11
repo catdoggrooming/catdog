@@ -434,3 +434,49 @@ html{overflow-x:hidden}
 .area-pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:8px}
 .area-pills a{background:var(--white);border:2px solid transparent;border-radius:999px;padding:10px 18px;font-family:var(--font-display);font-weight:500;box-shadow:var(--shadow-sm);transition:transform .25s var(--ease),border-color .25s var(--ease),box-shadow .25s var(--ease)}
 .area-pills a:hover{transform:translateY(-3px);border-color:var(--coral);box-shadow:0 14px 26px rgba(99,73,172,.18)}
+
+/* ===== Landing pages comerciais (servico, raca, felino) ===== */
+.lp-hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+@media(max-width:560px){
+  .lp-hero-cta{gap:10px}
+  .lp-hero-cta .btn{flex:1 1 100%;justify-content:center}
+}
+.lp-answer{background:#f3eefc;border-left:4px solid var(--coral)}
+
+/* checklist do que esta incluido */
+.lp-incl{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 26px;margin:0 0 22px !important;padding:0}
+.lp-incl li{display:flex;align-items:flex-start;gap:10px;margin-bottom:0 !important}
+.lp-check{flex-shrink:0;width:22px;height:22px;border-radius:50%;background:var(--amber);color:var(--ink);
+  display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:700;margin-top:3px}
+@media(max-width:680px){.lp-incl{grid-template-columns:1fr}}
+
+/* cards de apoio */
+.lp-cards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:6px 0 24px}
+.lp-card{background:var(--white);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow-sm);
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.lp-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.lp-card h3{font-size:1.15rem;margin-bottom:8px}
+.lp-card p{margin:0 !important;color:var(--ink-soft);font-size:.98rem;line-height:1.6}
+.lp-card a{color:var(--coral);font-weight:700;text-decoration:underline}
+@media(max-width:680px){.lp-cards{grid-template-columns:1fr}}
+
+/* nota de preco / observacao */
+.lp-note{background:var(--sand);border-radius:14px;padding:16px 20px;margin:0 0 24px;font-size:1rem;line-height:1.6}
+
+/* depoimentos reais do Google */
+.lp-reviews{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:6px 0 26px}
+.lp-review{background:var(--white);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow-sm);margin:0}
+.lp-review .tst-stars{color:var(--amber);letter-spacing:2px;font-size:1rem;margin-bottom:8px}
+.lp-review blockquote{margin:0 0 14px;font-size:.99rem;line-height:1.62;color:var(--ink)}
+.lp-review figcaption{display:flex;flex-direction:column;gap:4px;font-size:.9rem}
+.lp-review figcaption>a{font-family:var(--font-display);font-weight:600;color:var(--coral)}
+.lp-gtag{display:flex;align-items:center;gap:6px;color:var(--ink-soft);font-size:.82rem}
+.lp-gtag .glogo{width:14px;height:14px;flex-shrink:0}
+@media(max-width:680px){.lp-reviews{grid-template-columns:1fr}}
+
+/* blocos locais das paginas de cidade */
+.lp-local{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:6px 0 24px}
+.lp-local div{background:var(--white);border-radius:18px;padding:20px;box-shadow:var(--shadow-sm);text-align:center}
+.lp-local b{display:block;font-family:var(--font-display);font-size:1.5rem;color:var(--coral);line-height:1.2}
+.lp-local span{font-size:.92rem;color:var(--ink-soft)}
+@media(max-width:680px){.lp-local{grid-template-columns:1fr}}

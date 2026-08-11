@@ -53,16 +53,6 @@
       "permanent": true
     },
     {
-      "source": "/dog-grooming",
-      "destination": "/services",
-      "permanent": true
-    },
-    {
-      "source": "/cat-grooming",
-      "destination": "/services",
-      "permanent": true
-    },
-    {
       "source": "/pet-grooming",
       "destination": "/services",
       "permanent": true
@@ -88,11 +78,6 @@
       "permanent": true
     },
     {
-      "source": "/daycare",
-      "destination": "/services",
-      "permanent": true
-    },
-    {
       "source": "/team",
       "destination": "/about",
       "permanent": true
@@ -103,11 +88,6 @@
       "permanent": true
     },
     {
-      "source": "/services/:path+",
-      "destination": "/services",
-      "permanent": true
-    },
-    {
       "source": "/about-us",
       "destination": "/about",
       "permanent": true
@@ -115,11 +95,6 @@
     {
       "source": "/contact-us",
       "destination": "/contact",
-      "permanent": true
-    },
-    {
-      "source": "/pet-grooming/:path*",
-      "destination": "/services",
       "permanent": true
     },
     {
@@ -175,6 +150,196 @@
     {
       "source": "/westford",
       "destination": "/dog-grooming-westford-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/dog-grooming-in-lowell",
+      "destination": "/dog-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/dog-grooming",
+      "destination": "/dog-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/full-grooming",
+      "destination": "/dog-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/cat-grooming-in-lowell",
+      "destination": "/cat-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/cat-grooming",
+      "destination": "/cat-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/dog-bath",
+      "destination": "/dog-bath-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/bath",
+      "destination": "/dog-bath-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/bath-and-ofuro",
+      "destination": "/dog-bath-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/ofuro",
+      "destination": "/dog-bath-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/nail-trim",
+      "destination": "/dog-nail-trim-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/dog-nail-trim",
+      "destination": "/dog-nail-trim-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/teeth-cleaning",
+      "destination": "/dog-teeth-cleaning-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/dog-teeth-cleaning",
+      "destination": "/dog-teeth-cleaning-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/dog-daycare",
+      "destination": "/dog-daycare-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/daycare",
+      "destination": "/dog-daycare-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/hygiene-grooming",
+      "destination": "/dog-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming",
+      "destination": "/dog-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/cat-grooming",
+      "destination": "/cat-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/cat-groomer",
+      "destination": "/cat-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/cat-groomer-near-me",
+      "destination": "/cat-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/cat-grooming-near-me",
+      "destination": "/cat-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/daycare",
+      "destination": "/dog-daycare-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-daycare",
+      "destination": "/dog-daycare-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-bath",
+      "destination": "/dog-bath-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/bath",
+      "destination": "/dog-bath-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/ofuro",
+      "destination": "/dog-bath-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/nail-trim",
+      "destination": "/dog-nail-trim-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-nail-trim",
+      "destination": "/dog-nail-trim-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/teeth-cleaning",
+      "destination": "/dog-teeth-cleaning-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/dog-teeth-cleaning",
+      "destination": "/dog-teeth-cleaning-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/doodle-grooming",
+      "destination": "/doodle-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/goldendoodle-grooming",
+      "destination": "/goldendoodle-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/labradoodle-grooming",
+      "destination": "/labradoodle-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/poodle-grooming",
+      "destination": "/poodle-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/shih-tzu-grooming",
+      "destination": "/shih-tzu-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/long-hair-cat-grooming",
+      "destination": "/long-hair-cat-grooming-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/services/:path+",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/pet-grooming/:path*",
+      "destination": "/services",
       "permanent": true
     }
   ],
