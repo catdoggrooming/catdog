@@ -1,6 +1,6 @@
 # CatDog Grooming Salon
 
-> Family-owned dog and cat grooming salon at 684 Lakeview Ave, Lowell, Massachusetts. Founded by Taiza Silva in 2020. Rated 5.0 on Google. Bilingual service in English and Portuguese. Appointments Monday to Saturday.
+> Family-owned dog and cat grooming salon at 684 Lakeview Ave, Lowell, Massachusetts. Founded by Taiza Silva in 2020. Rated 5.0 on Google. Bilingual service in English and Portuguese. Appointments Monday to Saturday, starting at 9 AM.
 
 CatDog Grooming Salon provides professional pet grooming for dogs and cats in Lowell, MA and across Greater Lowell. Services include full grooming, dog grooming, cat grooming, hygiene grooming, bath and ofuro, de-shedding, nail trim, teeth cleaning without anesthesia, ear cleaning, anal gland expression and dog daycare. Appointments are made by phone, WhatsApp or the online form. Monthly grooming packages are available.
 
@@ -11,7 +11,7 @@ CatDog Grooming Salon provides professional pet grooming for dogs and cats in Lo
 - Phone: +1 (978) 323-9561
 - WhatsApp: +1 (978) 364-1330
 - Email: catdoggroomingsalonusa@gmail.com
-- Hours: Monday to Saturday, by appointment
+- Hours: Monday to Saturday, by appointment, starting at 9 AM
 - Languages: English and Portuguese
 - Google rating: 5.0 stars
 - Species served: dogs and cats, all breeds, coats and sizes
