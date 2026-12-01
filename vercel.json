@@ -3,6 +3,86 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/dog-grooming-chelmsford-ma",
+      "destination": "/service-areas#chelmsford",
+      "permanent": true
+    },
+    {
+      "source": "/pt/dog-grooming-chelmsford-ma",
+      "destination": "/pt/service-areas#chelmsford",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-dracut-ma",
+      "destination": "/service-areas#dracut",
+      "permanent": true
+    },
+    {
+      "source": "/pt/dog-grooming-dracut-ma",
+      "destination": "/pt/service-areas#dracut",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-tewksbury-ma",
+      "destination": "/service-areas#tewksbury",
+      "permanent": true
+    },
+    {
+      "source": "/pt/dog-grooming-tewksbury-ma",
+      "destination": "/pt/service-areas#tewksbury",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-billerica-ma",
+      "destination": "/service-areas#billerica",
+      "permanent": true
+    },
+    {
+      "source": "/pt/dog-grooming-billerica-ma",
+      "destination": "/pt/service-areas#billerica",
+      "permanent": true
+    },
+    {
+      "source": "/dog-grooming-westford-ma",
+      "destination": "/service-areas#westford",
+      "permanent": true
+    },
+    {
+      "source": "/pt/dog-grooming-westford-ma",
+      "destination": "/pt/service-areas#westford",
+      "permanent": true
+    },
+    {
+      "source": "/cat-grooming-chelmsford-ma",
+      "destination": "/service-areas#chelmsford",
+      "permanent": true
+    },
+    {
+      "source": "/pt/cat-grooming-chelmsford-ma",
+      "destination": "/pt/service-areas#chelmsford",
+      "permanent": true
+    },
+    {
+      "source": "/cat-grooming-dracut-ma",
+      "destination": "/service-areas#dracut",
+      "permanent": true
+    },
+    {
+      "source": "/pt/cat-grooming-dracut-ma",
+      "destination": "/pt/service-areas#dracut",
+      "permanent": true
+    },
+    {
+      "source": "/blog/dog-teeth-cleaning-without-anesthesia",
+      "destination": "/dog-teeth-cleaning-lowell-ma",
+      "permanent": true
+    },
+    {
+      "source": "/pt/blog/dog-teeth-cleaning-without-anesthesia",
+      "destination": "/pt/dog-teeth-cleaning-lowell-ma",
+      "permanent": true
+    },
+    {
       "source": "/home",
       "destination": "/",
       "permanent": true
