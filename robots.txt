@@ -26,7 +26,5 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://catdogsalon.com/sitemap.xml
+Sitemap: https://www.catdogsalon.com/sitemap.xml
 
-# Portuguese version
-Allow: /pt/

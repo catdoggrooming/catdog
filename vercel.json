@@ -334,12 +334,12 @@
     },
     {
       "source": "/pt/home",
-      "destination": "/pt/",
+      "destination": "/pt",
       "permanent": true
     },
     {
       "source": "/pt/index",
-      "destination": "/pt/",
+      "destination": "/pt",
       "permanent": true
     },
     {
@@ -399,12 +399,12 @@
     },
     {
       "source": "/pt/reviews",
-      "destination": "/pt/#reviews",
+      "destination": "/pt#reviews",
       "permanent": true
     },
     {
       "source": "/pt/testimonials",
-      "destination": "/pt/#reviews",
+      "destination": "/pt#reviews",
       "permanent": true
     },
     {
